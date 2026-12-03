@@ -44,11 +44,11 @@ I'm passionate about DevOps, Infrastructure as Code, and Cloud Architecture. Wit
 ## 📚 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Proxmox Made Its TrueNAS Partnership Official. Why It Matters for Your Home Lab](https://www.virtualizationhowto.com/2026/12/proxmox-made-its-truenas-partnership-official-why-it-matters-for-your-home-lab/)
 - [I Replaced One Host in My Proxmox Cluster. Here’s What Broke.](https://www.virtualizationhowto.com/2026/12/i-replaced-one-host-in-my-proxmox-cluster-heres-what-broke/)
 - [Microsoft Finally Gave Hyper‑V the Interface It Always Needed](https://www.virtualizationhowto.com/2026/11/microsoft-finally-gave-hyper-v-the-interface-it-always-needed/)
 - [Docker Is Changing Direction. Is It Time to Switch to Podman?](https://www.virtualizationhowto.com/2026/11/docker-is-changing-direction-is-it-time-to-switch-to-podman/)
 - [Hackers Broke Into VMware vCenter. Then They Went After Active Directory.](https://www.virtualizationhowto.com/2026/11/hackers-broke-into-vmware-vcenter-then-they-went-after-active-directory/)
-- [5 Home Lab Projects to Try This Weekend: November 27, 2026](https://www.virtualizationhowto.com/2026/11/5-home-lab-projects-to-try-this-weekend-november-27-2026/)
 <!-- BLOG-POST-LIST:END -->
 
 ## 🌱 Current Projects
