@@ -44,11 +44,11 @@ I'm passionate about DevOps, Infrastructure as Code, and Cloud Architecture. Wit
 ## 📚 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Can You Leave VMware for Nutanix Element and Keep Your Storage Array?](https://www.virtualizationhowto.com/2026/12/can-you-leave-vmware-for-nutanix-element-and-keep-your-storage-array/)
 - [WireGuard v2 Is Coming. What Happens to Your Home Lab VPN?](https://www.virtualizationhowto.com/2026/12/wireguard-v2-is-coming-what-happens-to-your-home-lab-vpn/)
 - [6 Home Lab Projects to Try This Weekend: December 4, 2026](https://www.virtualizationhowto.com/2026/12/6-home-lab-projects-to-try-this-weekend-december-4-2026/)
 - [Proxmox Datacenter Manager 1.2 Is Here. Can It Now Be Your Main Proxmox Interface?](https://www.virtualizationhowto.com/2026/12/proxmox-datacenter-manager-1-2-is-here-can-it-now-be-your-main-proxmox-interface/)
 - [Proxmox Made Its TrueNAS Partnership Official. Why It Matters for Your Home Lab](https://www.virtualizationhowto.com/2026/12/proxmox-made-its-truenas-partnership-official-why-it-matters-for-your-home-lab/)
-- [I Replaced One Host in My Proxmox Cluster. Here’s What Broke.](https://www.virtualizationhowto.com/2026/12/i-replaced-one-host-in-my-proxmox-cluster-heres-what-broke/)
 <!-- BLOG-POST-LIST:END -->
 
 ## 🌱 Current Projects
