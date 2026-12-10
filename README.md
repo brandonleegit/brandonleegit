@@ -44,11 +44,11 @@ I'm passionate about DevOps, Infrastructure as Code, and Cloud Architecture. Wit
 ## 📚 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [TrueNAS 27 Is Here. Containers Just Got Better on Your NAS](https://www.virtualizationhowto.com/2026/12/truenas-27-is-here-containers-just-got-better-on-your-nas/)
+- [Kubernetes 1.38 Is Coming. Is Your Container Runtime Ready?](https://www.virtualizationhowto.com/2026/12/kubernetes-1-38-is-coming-is-your-container-runtime-ready/)
 - [The 7 Best Proxmox Features That Landed in 2026 for Your Home Lab](https://www.virtualizationhowto.com/2026/12/the-7-best-proxmox-features-that-landed-in-2026-for-your-home-lab/)
 - [Docker VMM Is Here. Did Docker Just Build Its Own Hypervisor?](https://www.virtualizationhowto.com/2026/12/docker-vmm-is-here-did-docker-just-build-its-own-hypervisor/)
 - [Can You Leave VMware for Nutanix Element and Keep Your Storage Array?](https://www.virtualizationhowto.com/2026/12/can-you-leave-vmware-for-nutanix-element-and-keep-your-storage-array/)
-- [WireGuard v2 Is Coming. What Happens to Your Home Lab VPN?](https://www.virtualizationhowto.com/2026/12/wireguard-v2-is-coming-what-happens-to-your-home-lab-vpn/)
-- [6 Home Lab Projects to Try This Weekend: December 4, 2026](https://www.virtualizationhowto.com/2026/12/6-home-lab-projects-to-try-this-weekend-december-4-2026/)
 <!-- BLOG-POST-LIST:END -->
 
 ## 🌱 Current Projects
