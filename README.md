@@ -44,11 +44,11 @@ I'm passionate about DevOps, Infrastructure as Code, and Cloud Architecture. Wit
 ## 📚 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [A New Hypervisor Cooler Than Proxmox? Meet Talos Hypervisor](https://www.virtualizationhowto.com/2026/12/a-new-hypervisor-cooler-than-proxmox-meet-talos-hypervisor/)
 - [My 7 Best Home Lab Upgrades of 2026](https://www.virtualizationhowto.com/2026/12/my-7-best-home-lab-upgrades-of-2026/)
 - [Before You Buy More RAM for Your Home Lab, Try This](https://www.virtualizationhowto.com/2026/12/before-you-buy-more-ram-for-your-home-lab-try-this/)
 - [7 Home Lab Projects to Try This Weekend: December 11, 2026](https://www.virtualizationhowto.com/2026/12/7-home-lab-projects-to-try-this-weekend-december-11-2026/)
 - [I Finally Ran 10 Gig Fiber to My Home Lab’s Backup Site. I Should’ve Done It Sooner.](https://www.virtualizationhowto.com/2026/12/i-finally-ran-10-gig-fiber-to-my-home-labs-backup-site-i-shouldve-done-it-sooner/)
-- [TrueNAS 27 Is Here. Containers Just Got Better on Your NAS](https://www.virtualizationhowto.com/2026/12/truenas-27-is-here-containers-just-got-better-on-your-nas/)
 <!-- BLOG-POST-LIST:END -->
 
 ## 🌱 Current Projects
