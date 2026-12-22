@@ -44,11 +44,11 @@ I'm passionate about DevOps, Infrastructure as Code, and Cloud Architecture. Wit
 ## 📚 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Is This the Ultimate VMFS Alternative for Proxmox?](https://www.virtualizationhowto.com/2026/12/is-this-the-ultimate-vmfs-alternative-for-proxmox/)
 - [Can You Build a High-Speed Proxmox Cluster Without a Network Switch?](https://www.virtualizationhowto.com/2026/12/can-you-build-a-high-speed-proxmox-cluster-without-a-network-switch/)
 - [5 Predictions for Home Lab Tech in 2027](https://www.virtualizationhowto.com/2026/12/5-predictions-for-home-lab-tech-in-2027/)
 - [7 Home Lab Projects to Try This Weekend: December 18, 2026](https://www.virtualizationhowto.com/2026/12/7-home-lab-projects-to-try-this-weekend-december-18-2026/)
 - [PegaProx 1.6 Brings a New Way to Use Proxmox SAN Storage](https://www.virtualizationhowto.com/2026/12/pegaprox-1-6-brings-a-new-way-to-use-proxmox-san-storage/)
-- [7 Home Lab Technologies That Surprised Me in 2026](https://www.virtualizationhowto.com/2026/12/7-home-lab-technologies-that-surprised-me-in-2026/)
 <!-- BLOG-POST-LIST:END -->
 
 ## 🌱 Current Projects
