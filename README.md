@@ -44,11 +44,11 @@ I'm passionate about DevOps, Infrastructure as Code, and Cloud Architecture. Wit
 ## 📚 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [This Open-Source KVM Hypervisor Does Shared Storage Better Than Proxmox](https://www.virtualizationhowto.com/2026/12/this-open-source-kvm-hypervisor-does-shared-storage-better-than-proxmox/)
 - [I Priced My Home Lab in the Cloud and Got a $94,000 Reality Check](https://www.virtualizationhowto.com/2026/12/i-priced-my-home-lab-in-the-cloud-and-got-a-94000-reality-check/)
 - [My 5 Favorite Home Lab Operating Systems going into 2027](https://www.virtualizationhowto.com/2026/12/my-5-favorite-home-lab-operating-systems-going-into-2027/)
 - [Minisforum Teases MS-A3 Ultra and a 192GB Mini PC for Home Labs in 2027](https://www.virtualizationhowto.com/2026/12/minisforum-teases-ms-a3-ultra-and-a-192gb-mini-pc-for-home-labs-in-2027/)
 - [5 Home Lab Projects to Try This Weekend: December 25, 2026](https://www.virtualizationhowto.com/2026/12/5-home-lab-projects-to-try-this-weekend-december-25-2026/)
-- [5 Popular Self-Hosted Apps People Are Replacing In Home Labs in 2027](https://www.virtualizationhowto.com/2026/12/5-popular-self-hosted-apps-people-are-replacing-in-home-labs-in-2027/)
 <!-- BLOG-POST-LIST:END -->
 
 ## 🌱 Current Projects
